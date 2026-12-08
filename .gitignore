@@ -1,0 +1,12 @@
+# My local copy tool. It hardcodes paths on my own machine, so it is useless to
+# anyone else and stays out of the shared history.
+sync-from-eotg.sh
+
+# Backup leftovers from editing prompts by hand - never worth versioning.
+*.backup-*
+*.bak
+*~
+backup_*/
+backups*/
+
+.DS_Store
